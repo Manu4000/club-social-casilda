@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#145c3b">
-  <!-- GOOGLE ANALYTICS -->
+<!-- GOOGLE ANALYTICS -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-RT6P0BYN5J"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -15,8 +14,9 @@
 </script>
 <meta name="description" content="Información, actividades y encuentros de la Escuelita de Fútbol del Club Social Casilda.">
 <title>Club Social Casilda | Escuelita de Fútbol</title>
-  <link rel="icon" type="image/jpeg" href="/images-2.jpeg">
+<link rel="icon" type="image/jpeg" href="/images-2.jpeg">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
 <style>
 :root{--green:#145c3b;--dark:#0d402a;--soft:#eaf3ed;--ink:#17231c;--muted:#66736b;--paper:#f7f9f7;--line:#e1e9e3}
 *{box-sizing:border-box}
@@ -33,12 +33,7 @@ header{background:white;border-bottom:1px solid var(--line);position:sticky;top:
 nav{display:flex;gap:20px;font-size:14px;font-weight:bold}
 nav a:hover{color:var(--green)}
 .hero{padding:75px 0;background:linear-gradient(135deg,#f2f7f3,#fff 58%,#edf5ef)}
-.hero-grid{
-  display:grid;
-  grid-template-columns:0.85fr 1.15fr;
-  gap:30px;
-  align-items:center;
-}
+.hero-grid{display:grid;grid-template-columns:0.85fr 1.15fr;gap:30px;align-items:center}
 .eyebrow{color:var(--green);font-size:12px;font-weight:bold;letter-spacing:2px;text-transform:uppercase}
 h1{font-size:clamp(40px,6vw,68px);line-height:1.05;margin:18px 0}
 h1 span{color:var(--green)}
@@ -59,25 +54,9 @@ section{padding:65px 0}
 .card p,.activity-card p{color:var(--muted);margin:5px 0}
 .activity-card h3{margin:5px 0}
 .tag{display:inline-block;background:var(--soft);color:var(--green);padding:5px 10px;border-radius:20px;font-size:12px;font-weight:bold}
-  .galeria-actividad{
- display:grid;
- grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
- gap:12px;
- margin-top:18px;
-}
-
-.foto-actividad{
- width:100%;
- height:170px;
- object-fit:cover;
- border-radius:12px;
- cursor:pointer;
- transition:transform .2s ease;
-}
-
-.foto-actividad:hover{
- transform:scale(1.03);
-}
+.galeria-actividad{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-top:18px}
+.foto-actividad{width:100%;height:170px;object-fit:cover;border-radius:12px;cursor:pointer;transition:transform .2s ease}
+.foto-actividad:hover{transform:scale(1.03)}
 .activity-empty{background:white;border:1px dashed #b8cbbd;border-radius:18px;padding:28px;text-align:center;color:var(--muted)}
 .activity-empty strong{display:block;color:var(--ink)}
 .notice{background:var(--dark);color:white;border-radius:25px;padding:32px;display:flex;align-items:center;justify-content:space-between;gap:20px}
@@ -92,287 +71,181 @@ footer small{color:#a9c0b1}
 .notice,.footer-row{flex-direction:column;align-items:flex-start}
 nav{gap:10px;font-size:12px}
 }
-
 @media(max-width:520px){
-  .nav{
-    flex-direction:column;
-    flex-wrap:wrap;
-    justify-content:center;
-    align-items:center;
-    padding:12px;
-    gap:12px;
-    text-align:center;
-  }
-
-  .brand{
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    text-align:center;
-    margin:0 auto;
-  }
-
-  nav{
-    width:100%;
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    align-items:center;
-    gap:8px 14px;
-    font-size:13px;
-  }
-
-  nav a{
-    white-space:nowrap;
-  }
-
-  .hero{padding:45px 0}
-  .hero p{font-size:16px}
-  section{padding:45px 0}
+.nav{flex-direction:column;flex-wrap:wrap;justify-content:center;align-items:center;padding:12px;gap:12px;text-align:center}
+.brand{display:flex;justify-content:center;align-items:center;text-align:center;margin:0 auto}
+nav{width:100%;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 14px;font-size:13px}
+nav a{white-space:nowrap}
+.hero{padding:45px 0}
+.hero p{font-size:16px}
+section{padding:45px 0}
 }
+#botonTema{background:#e8f2eb;color:#075c36;border:1px solid #c9dfcf;border-radius:50%;width:44px;height:44px;font-size:21px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+html[data-tema="oscuro"] body{background:#111b15;color:#e5eee7}
+html[data-tema="oscuro"] header{background:#101d15}
+html[data-tema="oscuro"] section{background:#19271e!important;color:#e5eee7!important}
+html[data-tema="oscuro"] article{background:#203329!important;color:#e5eee7!important;border-color:#354b3c!important}
+html[data-tema="oscuro"] h1,html[data-tema="oscuro"] h2,html[data-tema="oscuro"] h3,html[data-tema="oscuro"] p,html[data-tema="oscuro"] label{color:#e5eee7}
+html[data-tema="oscuro"] a{color:#a9dfb8}
+html[data-tema="oscuro"] input,html[data-tema="oscuro"] select,html[data-tema="oscuro"] textarea{background:#26382c;color:white;border-color:#49604e}
+html[data-tema="oscuro"] #botonTema{background:#344a39;color:#ffe49a;border-color:#536c58}
+.hero-carousel{width:100%;min-height:420px;height:420px;position:relative;overflow:hidden;border-radius:25px;background:#145c3b;box-shadow:0 12px 30px rgba(0,0,0,.15)}
+.portada-slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;pointer-events:none}
+.portada-slide.activa{opacity:1;pointer-events:auto}
+.portada-slide img{width:100%;height:100%;min-height:340px;object-fit:contain;display:block;background:#145c3b}
+.portada-overlay{position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(0,0,0,.75));display:flex;flex-direction:column;justify-content:flex-end;padding:28px;color:white}
+.portada-overlay strong{font-size:25px}
+.portada-overlay span{font-size:13px}
+.portada-flecha{position:absolute;z-index:3;top:50%;transform:translateY(-50%);width:42px;height:42px;border:0;border-radius:50%;background:#ffffffdd;color:#145c3b;font-size:25px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.portada-anterior{left:12px}.portada-siguiente{right:12px}
+.portada-puntos{position:absolute;z-index:3;bottom:12px;left:0;right:0;display:flex;justify-content:center;gap:8px}
+.portada-punto{width:10px;height:10px;padding:0;border:0;border-radius:50%;background:#ffffff99;cursor:pointer}
+.portada-punto.activo{background:white;transform:scale(1.25)}
+@media(max-width:800px){.hero-carousel{min-height:480px;height:480px}.portada-slide img{min-height:300px}}
 
- 
-/* BOTÓN DE MODO CLARO Y OSCURO */
-#botonTema{
-  background:#e8f2eb;
-  color:#075c36;
-  border:1px solid #c9dfcf;
-  border-radius:50%;
-  width:44px;
-  height:44px;
-  font-size:21px;
-  cursor:pointer;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  flex-shrink:0;
+/* REDISEÑO INMERSIVO — CLUB SOCIAL CASILDA */
+:root{
+  --green:#19a765;--dark:#061b12;--soft:#e7f5ec;--ink:#edf7f0;
+  --muted:#a9bdb0;--paper:#07160f;--line:rgba(178,226,195,.16);
+  --glow:rgba(34,197,112,.28);
 }
-
-/* MODO OSCURO */
-html[data-tema="oscuro"] body{
-  background:#111b15;
-  color:#e5eee7;
+html{scroll-padding-top:90px}
+body{
+  background:radial-gradient(ellipse at 12% 8%,rgba(21,112,66,.20),transparent 35%),
+  radial-gradient(ellipse at 88% 34%,rgba(15,89,52,.16),transparent 34%),#07160f;
+  color:#edf7f0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Arial,sans-serif;overflow-x:hidden;
 }
-
-html[data-tema="oscuro"] header{
-  background:#101d15;
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.32;
+  background-image:radial-gradient(circle,rgba(105,255,166,.85) 1px,transparent 1.8px),radial-gradient(circle,rgba(105,255,166,.45) 1px,transparent 1.8px);
+  background-size:130px 150px,210px 230px;background-position:0 0,65px 90px;
+  animation:particulas 24s linear infinite;
 }
-
-html[data-tema="oscuro"] section{
-  background:#19271e !important;
-  color:#e5eee7 !important;
+@keyframes particulas{from{background-position:0 0,65px 90px}to{background-position:0 650px,65px 790px}}
+body>*{position:relative;z-index:1}
+.topline{height:4px;background:linear-gradient(90deg,#0a4c2d,#36e58d,#a4f5c2,#0a4c2d);box-shadow:0 0 22px #26c87988}
+header{background:rgba(5,22,14,.86);border-bottom:1px solid rgba(160,230,184,.16);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+.nav{min-height:82px}
+.brand{color:#f2fff6;letter-spacing:.2px}
+.brand img{filter:drop-shadow(0 0 12px rgba(63,220,130,.28))}
+.brand small{color:#9cb8a5;letter-spacing:1.4px}
+nav{gap:clamp(10px,1.7vw,23px);color:#dceee2}
+nav a{position:relative;transition:color .2s ease}
+nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-8px;height:2px;background:#45e58d;transition:right .25s ease}
+nav a:hover{color:#71efa9}
+nav a:hover::after{right:0}
+.hero{
+  position:relative;isolation:isolate;min-height:650px;padding:88px 0;overflow:hidden;
+  background:radial-gradient(ellipse at 70% 45%,rgba(27,151,82,.25),transparent 42%),linear-gradient(120deg,#06170f 0%,#0a2a1a 52%,#07180f 100%);
 }
-
-html[data-tema="oscuro"] article{
-  background:#203329 !important;
-  color:#e5eee7 !important;
-  border-color:#354b3c !important;
+.hero::before{
+  content:"";position:absolute;z-index:-1;inset:0;opacity:.22;
+  background:linear-gradient(90deg,transparent 49.8%,#b5f5c8 50%,transparent 50.2%),
+  radial-gradient(ellipse at center,transparent 38%,#9ce7b6 38.2%,transparent 38.5%),
+  radial-gradient(ellipse at center,transparent 62%,#9ce7b6 62.2%,transparent 62.5%);
+  transform:perspective(600px) rotateX(58deg) scale(1.7) translateY(28%);transform-origin:center bottom;
+  mask-image:linear-gradient(to bottom,transparent 8%,black 75%);
 }
-
-html[data-tema="oscuro"] h1,
-html[data-tema="oscuro"] h2,
-html[data-tema="oscuro"] h3,
-html[data-tema="oscuro"] p,
-html[data-tema="oscuro"] label{
-  color:#e5eee7;
-}
-
-html[data-tema="oscuro"] a{
-  color:#a9dfb8;
-}
-
-html[data-tema="oscuro"] input,
-html[data-tema="oscuro"] select,
-html[data-tema="oscuro"] textarea{
-  background:#26382c;
-  color:white;
-  border-color:#49604e;
-}
-
-html[data-tema="oscuro"] #botonTema{
-  background:#344a39;
-  color:#ffe49a;
-  border-color:#536c58;
-}
-
-/* CARRUSEL DE FOTOS DE PORTADA */
-.hero-carousel{
-  width:100%;
-  min-height:420px;
-  height:420px;
-  position:relative;
-  overflow:hidden;
-  border-radius:25px;
-  background:#145c3b;
-  box-shadow:0 12px 30px rgba(0,0,0,.15);
-}
-
-.portada-slide{
-  position:absolute;
-  inset:0;
-  opacity:0;
-  transition:opacity .8s ease;
-  pointer-events:none;
-}
-
-.portada-slide.activa{
-  opacity:1;
-  pointer-events:auto;
-}
-
-.portada-slide img{
-  width:100%;
-  height:100%;
-  min-height:340px;
-  object-fit:contain;
-  display:block;
-  background:#145c3b;
-}
-
-.portada-overlay{
-  position:absolute;
-  inset:0;
-  background:linear-gradient(transparent 45%,rgba(0,0,0,.75));
-  display:flex;
-  flex-direction:column;
-  justify-content:flex-end;
-  padding:28px;
-  color:white;
-}
-
-.portada-overlay strong{
-  font-size:25px;
-}
-
-.portada-overlay span{
-  font-size:13px;
-}
-
-.portada-flecha{
-  position:absolute;
-  z-index:3;
-  top:50%;
-  transform:translateY(-50%);
-  width:42px;
-  height:42px;
-  border:0;
-  border-radius:50%;
-  background:#ffffffdd;
-  color:#145c3b;
-  font-size:25px;
-  cursor:pointer;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-}
-
-.portada-anterior{left:12px}
-.portada-siguiente{right:12px}
-
-.portada-puntos{
-  position:absolute;
-  z-index:3;
-  bottom:12px;
-  left:0;
-  right:0;
-  display:flex;
-  justify-content:center;
-  gap:8px;
-}
-
-.portada-punto{
-  width:10px;
-  height:10px;
-  padding:0;
-  border:0;
-  border-radius:50%;
-  background:#ffffff99;
-  cursor:pointer;
-}
-
-.portada-punto.activo{
-  background:white;
-  transform:scale(1.25);
-}
-
+.hero-grid{grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,70px)}
+.eyebrow{color:#62e99d;letter-spacing:3px;font-size:11px}
+h1{color:#f4fff7;font-size:clamp(43px,6.4vw,78px);letter-spacing:-2.8px;line-height:.99;text-wrap:balance;text-shadow:0 8px 35px rgba(0,0,0,.25)}
+h1 span{color:#5ce696;background:linear-gradient(100deg,#45df88,#b4ffd0);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero p{color:#c0d5c8;font-size:clamp(16px,1.5vw,19px);line-height:1.8}
+.button{background:linear-gradient(135deg,#22b96d,#087a43);color:#fff;padding:13px 23px;border:1px solid rgba(173,255,202,.2);border-radius:999px;box-shadow:0 8px 25px rgba(15,165,83,.2);transition:transform .22s ease,box-shadow .22s ease,filter .22s ease}
+.button:hover{transform:translateY(-3px);box-shadow:0 13px 32px rgba(15,185,91,.32);filter:brightness(1.08)}
+.button.secondary{background:rgba(255,255,255,.06);color:#e8fff0;border:1px solid rgba(180,235,196,.28);box-shadow:none}
+.hero-carousel{min-height:440px;height:440px;border:1px solid rgba(190,255,211,.2);border-radius:26px;background:#102d1d;box-shadow:0 25px 75px rgba(0,0,0,.38),0 0 55px rgba(30,190,100,.12)}
+.portada-slide img{object-fit:cover;background:#102d1d}
+.portada-overlay{background:linear-gradient(transparent 30%,rgba(1,13,7,.88));padding:30px}
+.portada-overlay strong{font-size:clamp(22px,3vw,30px);text-shadow:0 3px 15px #000}
+.portada-overlay span{color:#d5eadc}
+.portada-flecha{background:rgba(245,255,248,.9);box-shadow:0 4px 20px #0004}
+.portada-punto.activo{background:#5ce696}
+section{background:transparent}
+section:nth-of-type(even){background:rgba(255,255,255,.018)}
+.section-head h2{color:#f0fff5;font-size:clamp(29px,4vw,40px);letter-spacing:-1px}
+.section-head p{color:#a9bdb0}
+.cards{gap:20px}
+.card,.activity-card{background:linear-gradient(145deg,rgba(20,53,35,.94),rgba(10,34,21,.96));border:1px solid rgba(167,226,185,.15);border-radius:20px;padding:25px;box-shadow:0 12px 35px rgba(0,0,0,.14);transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+.card:hover,.activity-card:hover{transform:translateY(-6px);border-color:rgba(85,231,145,.5);box-shadow:0 18px 42px rgba(0,0,0,.25),0 0 25px rgba(36,185,99,.09)}
+.card-icon{font-size:30px;filter:drop-shadow(0 0 12px rgba(83,229,143,.3))}
+.card h3,.activity-card h3{color:#effff4;font-size:20px}
+.card p,.activity-card p{color:#afc5b6}
+.tag{background:rgba(56,205,119,.14);color:#78efa8;border:1px solid rgba(91,229,144,.2)}
+.activity-empty{background:rgba(20,53,35,.7);border:1px dashed rgba(133,209,157,.35);color:#afc5b6}
+.activity-empty strong{color:#e8fff0}
+#equipo{background:rgba(13,42,26,.62)!important}
+#equipo h3{color:#70eaa0!important}
+#equipo article{background:linear-gradient(145deg,#163d27,#0b2818)!important;border:1px solid rgba(167,226,185,.16)!important}
+#equipo article h3{color:#eafff0!important}
+#equipo article p{color:#b6cdbd!important}
+#publicaciones,#encuentros,#ubicacion{background:transparent}
+#ubicacion h2{color:#eafff0!important}
+#ubicacion p{color:#afc5b6!important}
+#ubicacion> .wrap>div{border:1px solid rgba(167,226,185,.16)}
+.notice{background:radial-gradient(ellipse at 90% 0%,rgba(69,225,135,.2),transparent 45%),linear-gradient(120deg,#12452b,#092819);border:1px solid rgba(142,237,174,.2);box-shadow:0 18px 48px rgba(0,0,0,.22)}
+.notice p{color:#c0d8c9}
+.notice .button{background:#eafff0;color:#0b512d}
+#contacto> .wrap>div:last-child{background:linear-gradient(145deg,#153d27,#0b2818)!important;border:1px solid rgba(167,226,185,.16)!important;box-shadow:0 16px 40px rgba(0,0,0,.2)!important}
+#contacto h2,#contacto h3{color:#eafff0!important}
+#contacto p{color:#b6cdbd!important}
+#contacto hr{border-color:rgba(167,226,185,.18)!important}
+#contacto a{color:#6ce99d!important}
+#contacto a.button{color:#fff!important}
+#botonTema{background:rgba(255,255,255,.08);color:#baf8ce;border:1px solid rgba(170,236,190,.25)}
+footer{background:#04110a;color:#d9f0e1;border-top:1px solid rgba(167,226,185,.13)}
+footer small{color:#91ad9b}
+.galeria-actividad img{border:1px solid rgba(167,226,185,.18)}
+html[data-tema="oscuro"] body{background:#07160f;color:#edf7f0}
+html[data-tema="oscuro"] header{background:rgba(5,22,14,.9)}
+html[data-tema="oscuro"] section{background:transparent!important;color:#edf7f0!important}
+html[data-tema="oscuro"] article{background:linear-gradient(145deg,#163d27,#0b2818)!important;color:#edf7f0!important;border-color:rgba(167,226,185,.16)!important}
+html[data-tema="oscuro"] h1,html[data-tema="oscuro"] h2,html[data-tema="oscuro"] h3,html[data-tema="oscuro"] p,html[data-tema="oscuro"] label{color:#edf7f0}
+html[data-tema="oscuro"] a{color:#a9dfb8}
+html[data-tema="oscuro"] #botonTema{background:#203d2b;color:#ffe49a}
 @media(max-width:800px){
-  .hero-carousel{
-    min-height:480px;
-height:480px;
-  }
-
-  .portada-slide img{
-    min-height:300px;
-  }
+  .hero{padding:62px 0;min-height:auto}
+  .hero-grid{grid-template-columns:1fr;gap:34px}
+  .hero-carousel{height:390px;min-height:390px}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  nav{flex-wrap:wrap;justify-content:center}
 }
-
+@media(max-width:520px){
+  .nav{padding:13px 0;gap:12px}
+  .brand img{width:42px;height:42px}
+  nav{gap:8px 13px;font-size:12px}
+  nav a::after{bottom:-4px}
+  .hero{padding:48px 0}
+  h1{font-size:clamp(42px,12vw,58px);letter-spacing:-1.8px}
+  .hero p{font-size:16px}
+  .hero-carousel{height:330px;min-height:330px;border-radius:19px}
+  .portada-overlay{padding:20px}
+  .cards{grid-template-columns:1fr}
+  section{padding:48px 0}
+  .card,.activity-card{padding:21px}
+  #equipo{padding:48px 18px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+}
 </style>
 </head>
 <body>
-  <!-- PANTALLA DE MANTENIMIENTO -->
+<!-- PANTALLA DE MANTENIMIENTO -->
 <style>
 #mantenimiento{
- position:fixed;
- inset:0;
- z-index:999999;
- background:
- radial-gradient(ellipse at 50% 0%,#397653 0%,transparent 55%),
- linear-gradient(145deg,#102f21,#071b12);
- display:flex;
- align-items:center;
- justify-content:center;
- padding:25px;
- text-align:center;
- color:white;
- font-family:Arial,sans-serif;
+ position:fixed;inset:0;z-index:999999;
+ background:radial-gradient(ellipse at 50% 0%,#397653 0%,transparent 55%),linear-gradient(145deg,#102f21,#071b12);
+ display:flex;align-items:center;justify-content:center;padding:25px;text-align:center;color:white;font-family:Arial,sans-serif;
 }
-
-.mantenimiento-contenido{
- max-width:650px;
- width:100%;
-}
-
-.mantenimiento-cancha{
- font-size:75px;
- margin-bottom:25px;
-}
-
-.mantenimiento-club{
- font-size:19px;
- font-weight:bold;
- letter-spacing:3px;
- margin-bottom:35px;
-}
-
-.mantenimiento-titulo{
- font-size:clamp(30px,6vw,48px);
- font-weight:800;
- margin-bottom:18px;
-}
-
-.mantenimiento-texto{
- color:#d7e6dc;
- font-size:17px;
- line-height:1.7;
-}
-
-.mantenimiento-final{
- display:inline-block;
- margin-top:30px;
- padding:13px 25px;
- border:1px solid #8db69a;
- border-radius:30px;
- font-weight:bold;
-}
-
-@media(max-width:500px){
- .mantenimiento-club{font-size:15px}
- .mantenimiento-cancha{font-size:60px}
-}
+.mantenimiento-contenido{max-width:650px;width:100%}
+.mantenimiento-cancha{font-size:75px;margin-bottom:25px}
+.mantenimiento-club{font-size:19px;font-weight:bold;letter-spacing:3px;margin-bottom:35px}
+.mantenimiento-titulo{font-size:clamp(30px,6vw,48px);font-weight:800;margin-bottom:18px}
+.mantenimiento-texto{color:#d7e6dc;font-size:17px;line-height:1.7}
+.mantenimiento-final{display:inline-block;margin-top:30px;padding:13px 25px;border:1px solid #8db69a;border-radius:30px;font-weight:bold}
+@media(max-width:500px){.mantenimiento-club{font-size:15px}.mantenimiento-cancha{font-size:60px}}
 </style>
-
-
-
 
 <header>
 <div class="wrap nav">
@@ -380,7 +253,6 @@ height:480px;
 <img src="/images-2.jpeg" alt="Escudo del Club Social Casilda">
 <span>Club Social Casilda<small>Escuelita de Fútbol</small></span>
 </a>
-
 <nav>
 <a href="#inicio">Inicio</a>
 <a href="#actividades">Actividades</a>
@@ -389,11 +261,7 @@ height:480px;
 <a href="#contacto">Contacto</a>
 <a href="/admin.html">🔐 Administración</a>
 </nav>
-
-<button id="botonTema" type="button" aria-label="Cambiar tema" title="Cambiar modo de visualización">
-🌙
-</button>
-
+<button id="botonTema" type="button" aria-label="Cambiar tema" title="Cambiar modo de visualización">🌙</button>
 </div>
 </header>
 
@@ -416,12 +284,9 @@ height:480px;
       </div>
     </div>
   </div>
-
   <button class="portada-flecha portada-anterior" id="portadaAnterior" type="button" aria-label="Foto anterior">‹</button>
   <button class="portada-flecha portada-siguiente" id="portadaSiguiente" type="button" aria-label="Foto siguiente">›</button>
-
   <div class="portada-puntos" id="portadaPuntos"></div>
-</div>
 </div>
 </div>
 </section>
@@ -440,6 +305,7 @@ height:480px;
 </div>
 </div>
 </section>
+
 <section id="categorias" style="padding-top:0">
 <div class="wrap">
 <div class="section-head">
@@ -452,28 +318,24 @@ height:480px;
 </div>
 </div>
 </section>
- 
 
 <section id="equipo" style="padding:65px 20px;background:#f2f7f3">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="eyebrow">Club Social Casilda</div>
-      <h2>Nuestro equipo de trabajo</h2>
-      <p>Conocé a los profesores y ayudantes que acompañan a nuestros jugadores en cada entrenamiento.</p>
-    </div>
-
-    <h3 style="color:#176b3a;margin:30px 0 18px">Profesores</h3>
-    <div id="equipoProfesores" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px">
-      <p>Cargando profesores...</p>
-    </div>
-
-    <h3 style="color:#176b3a;margin:40px 0 18px">Ayudantes</h3>
-    <div id="equipoAyudantes" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:22px">
-      <p>Cargando ayudantes...</p>
-    </div>
-  </div>
+<div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Club Social Casilda</div>
+<h2>Nuestro equipo de trabajo</h2>
+<p>Conocé a los profesores y ayudantes que acompañan a nuestros jugadores en cada entrenamiento.</p>
+</div>
+<h3 style="color:#176b3a;margin:30px 0 18px">Profesores</h3>
+<div id="equipoProfesores" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px">
+<p>Cargando profesores...</p>
+</div>
+<h3 style="color:#176b3a;margin:40px 0 18px">Ayudantes</h3>
+<div id="equipoAyudantes" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:22px">
+<p>Cargando ayudantes...</p>
+</div>
+</div>
 </section>
-
 
 <section id="publicaciones" style="padding-top:0">
 <div class="wrap">
@@ -497,91 +359,40 @@ height:480px;
 </div>
 </section>
 
-
 <section id="ubicacion" style="padding:55px 0">
 <div class="wrap">
-
-<h2 style="color:#12452b;text-align:center;font-size:30px">
-📍 ¿Dónde estamos?
-</h2>
-
-<p style="text-align:center;color:#65766a;margin-bottom:25px">
-Encontranos en la sede del Club Social Casilda.
-</p>
-
+<h2 style="color:#12452b;text-align:center;font-size:30px">📍 ¿Dónde estamos?</h2>
+<p style="text-align:center;color:#65766a;margin-bottom:25px">Encontranos en la sede del Club Social Casilda.</p>
 <div style="border-radius:20px;overflow:hidden;box-shadow:0 8px 28px rgba(15,65,35,.12)">
-<iframe
-src="https://www.google.com/maps?q=Dante+Alighieri+1945,+Casilda,+Santa+Fe,+Argentina&output=embed"
-width="100%"
-height="350"
-style="border:0;display:block"
-loading="lazy"
-allowfullscreen>
-</iframe>
+<iframe src="https://www.google.com/maps?q=Dante+Alighieri+1945,+Casilda,+Santa+Fe,+Argentina&output=embed" width="100%" height="350" style="border:0;display:block" loading="lazy" allowfullscreen></iframe>
 </div>
-
 <p style="text-align:center;margin-top:20px">
-<a href="https://www.google.com/maps/search/?api=1&query=Dante+Alighieri+1945+Casilda+Santa+Fe+Argentina"
-target="_blank"
-style="display:inline-block;background:#08743e;color:white;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:700">
-Cómo llegar al club ↗
-</a>
+<a href="https://www.google.com/maps/search/?api=1&query=Dante+Alighieri+1945+Casilda+Santa+Fe+Argentina" target="_blank" style="display:inline-block;background:#08743e;color:white;padding:13px 24px;border-radius:30px;text-decoration:none;font-weight:700">Cómo llegar al club ↗</a>
 </p>
-
 </div>
 </section>
 
-
 <section id="contacto" style="padding-top:0">
 <div class="wrap">
-
 <div class="notice">
 <div>
 <h2>La vida del club la hacemos entre todos.</h2>
 <p>Compartí esta página con las familias para que tengan a mano toda la información de la Escuelita.</p>
 </div>
-
-<a class="button"
-href="https://wa.me/?text=Te%20comparto%20la%20p%C3%A1gina%20de%20la%20Escuelita%20de%20F%C3%BAtbol%20del%20Club%20Social%20Casilda%3A%20https%3A%2F%2Fclub-social-casilda.vercel.app"
-target="_blank">
-Compartir por WhatsApp ↗
-</a>
+<a class="button" href="https://wa.me/?text=Te%20comparto%20la%20p%C3%A1gina%20de%20la%20Escuelita%20de%20F%C3%BAtbol%20del%20Club%20Social%20Casilda%3A%20https%3A%2F%2Fclub-social-casilda.vercel.app" target="_blank">Compartir por WhatsApp ↗</a>
 </div>
 
 <div style="background:#fff;padding:30px;border-radius:20px;margin-top:25px;box-shadow:0 8px 28px rgba(15,65,35,.10);border:1px solid #e4eee6">
-
 <h2 style="color:#12452b;margin-top:0">Secretaría del Club Social Casilda</h2>
-
-<p style="font-size:16px;color:#65766a">
-Para consultas e información, comunicate con nuestra Secretaría.
-</p>
-
-<p style="font-size:18px;font-weight:700;margin-bottom:15px">
-📱 <a href="https://wa.me/5493464610090" target="_blank" style="color:#08743e;text-decoration:none">
-+54 9 3464 61-0090
-</a>
-</p>
-
-<a href="https://wa.me/5493464610090" target="_blank"
-style="display:inline-block;background:#25D366;color:white;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:700;margin-bottom:20px">
-Contactar a Secretaría por WhatsApp ↗
-</a>
-
+<p style="font-size:16px;color:#65766a">Para consultas e información, comunicate con nuestra Secretaría.</p>
+<p style="font-size:18px;font-weight:700;margin-bottom:15px">📱 <a href="https://wa.me/5493464610090" target="_blank" style="color:#08743e;text-decoration:none">+54 9 3464 61-0090</a></p>
+<a href="https://wa.me/5493464610090" target="_blank" style="display:inline-block;background:#25D366;color:white;padding:12px 22px;border-radius:30px;text-decoration:none;font-weight:700;margin-bottom:20px">Contactar a Secretaría por WhatsApp ↗</a>
 <hr style="border:0;border-top:1px solid #e4eee6;margin:15px 0">
-
 <h3 style="color:#12452b">🕒 Horarios de atención</h3>
-
-<p style="color:#65766a;line-height:1.8;margin-bottom:0">
-<strong>Lunes a viernes</strong><br>
-9:00 a 13:00 hs<br>
-16:00 a 19:00 hs
-</p>
-
+<p style="color:#65766a;line-height:1.8;margin-bottom:0"><strong>Lunes a viernes</strong><br>9:00 a 13:00 hs<br>16:00 a 19:00 hs</p>
 </div>
 </div>
 </section>
-
-
 </main>
 
 <footer>
@@ -620,11 +431,10 @@ function tarjetaVacia(contenedor,texto){
  caja.appendChild(fuerte);
  contenedor.appendChild(caja);
 }
+
 async function cargarCategorias(){
  const contenedor=document.getElementById("listaCategorias");
-
- const {data,error}=await db
-  .from("categorias")
+ const {data,error}=await db.from("categorias")
   .select("id,nombre,descripcion,imagen_url")
   .eq("publicado",true)
   .order("nombre",{ascending:false});
@@ -634,18 +444,14 @@ async function cargarCategorias(){
   console.error(error);
   return;
  }
-
  if(!data||data.length===0){
   tarjetaVacia(contenedor,"Próximamente publicaremos nuestras categorías.");
   return;
  }
-
  contenedor.innerHTML="";
-
  data.forEach(categoria=>{
   const tarjeta=document.createElement("article");
   tarjeta.className="card";
-
   if(categoria.imagen_url){
    const foto=document.createElement("img");
    foto.src=categoria.imagen_url;
@@ -653,21 +459,17 @@ async function cargarCategorias(){
    foto.style="width:100%;height:170px;object-fit:cover;border-radius:12px;margin-bottom:12px";
    tarjeta.appendChild(foto);
   }
-
   const titulo=document.createElement("h3");
   titulo.textContent="Categoría "+categoria.nombre;
   tarjeta.appendChild(titulo);
-
   const descripcion=document.createElement("p");
   descripcion.textContent=categoria.descripcion||"Conocé las novedades de este equipo.";
   tarjeta.appendChild(descripcion);
-
   const enlace=document.createElement("a");
   enlace.className="button";
   enlace.href="/categoria.html?cat="+encodeURIComponent(categoria.nombre);
   enlace.textContent="Ver categoría →";
   tarjeta.appendChild(enlace);
-
   contenedor.appendChild(tarjeta);
  });
 }
@@ -685,113 +487,85 @@ async function cargarActividades(){
   console.error(error);
   return;
  }
-
  if(!data||data.length===0){
   tarjetaVacia(contenedor,"Todavía no hay publicaciones. ¡Pronto encontrarás novedades!");
   return;
  }
-
  contenedor.innerHTML="";
  data.forEach(item=>{
   const tarjeta=document.createElement("article");
   tarjeta.className="activity-card";
-
   const tag=document.createElement("span");
   tag.className="tag";
   tag.textContent=item.categoria||"Actividad";
   tarjeta.appendChild(tag);
-
   const titulo=document.createElement("h3");
   titulo.textContent=item.titulo;
   tarjeta.appendChild(titulo);
-
   agregarTexto(tarjeta,"p",item.descripcion);
   if(item.fecha)agregarTexto(tarjeta,"p","📅 "+fechaBonita(item.fecha));
   if(item.horario)agregarTexto(tarjeta,"p","🕒 "+item.horario);
   if(item.lugar)agregarTexto(tarjeta,"p","📍 "+item.lugar);
-   if(item.lugar)agregarTexto(tarjeta,"p","📍 "+item.lugar);
 
-// Galería de fotos de la actividad
-if(Array.isArray(item.fotos)&&item.fotos.length>0){
- const galeria=document.createElement("div");
- galeria.className="galeria-actividad";
-
- item.fotos.forEach(url=>{
-  const foto=document.createElement("img");
-  foto.src=url;
-  foto.alt="Foto de "+item.titulo;
-  foto.loading="lazy";
-  foto.className="foto-actividad";
-
-  foto.addEventListener("click",()=>{
-   window.open(url,"_blank");
-  });
-
-  galeria.appendChild(foto);
- });
-
- tarjeta.appendChild(galeria);
-}
-
-contenedor.appendChild(tarjeta);
-
+  if(Array.isArray(item.fotos)&&item.fotos.length>0){
+   const galeria=document.createElement("div");
+   galeria.className="galeria-actividad";
+   item.fotos.forEach(url=>{
+    const foto=document.createElement("img");
+    foto.src=url;
+    foto.alt="Foto de "+item.titulo;
+    foto.loading="lazy";
+    foto.className="foto-actividad";
+    foto.addEventListener("click",()=>window.open(url,"_blank"));
+    galeria.appendChild(foto);
+   });
+   tarjeta.appendChild(galeria);
+  }
   contenedor.appendChild(tarjeta);
  });
 }
 
-
 async function cargarPartidos(){
  const contenedor=document.getElementById("listaPartidos");
-
  const [partidos,clubes,canchas,actividades]=await Promise.all([
   db.from("partidos").select("*").order("fecha",{ascending:true,nullsFirst:false}),
   db.from("clubes").select("id,nombre"),
   db.from("canchas").select("id,nombre,ubicacion"),
   db.from("actividades").select("id").eq("publicado",true)
  ]);
-
  if(partidos.error||clubes.error||canchas.error||actividades.error){
   tarjetaVacia(contenedor,"No pudimos cargar el fixture. Intentá nuevamente más tarde.");
   console.error(partidos.error||clubes.error||canchas.error||actividades.error);
   return;
  }
-
  const idsPublicados=new Set((actividades.data||[]).map(a=>String(a.id)));
  const visibles=(partidos.data||[]).filter(p=>p.actividad_id&&idsPublicados.has(String(p.actividad_id)));
-
  if(visibles.length===0){
   tarjetaVacia(contenedor,"Todavía no hay encuentros publicados.");
   return;
  }
-
  const mapaClubes=new Map((clubes.data||[]).map(c=>[String(c.id),c.nombre]));
  const mapaCanchas=new Map((canchas.data||[]).map(c=>[String(c.id),c]));
-
  contenedor.innerHTML="";
  visibles.forEach(partido=>{
   const tarjeta=document.createElement("article");
   tarjeta.className="activity-card";
-
   const tag=document.createElement("span");
   tag.className="tag";
   tag.textContent=partido.categoria||"Encuentro";
   tarjeta.appendChild(tag);
-
   const titulo=document.createElement("h3");
   const local=mapaClubes.get(String(partido.club_local_id))||"Club local";
   const visitante=mapaClubes.get(String(partido.club_visitante_id))||"Club visitante";
   titulo.textContent=local+" vs. "+visitante;
   tarjeta.appendChild(titulo);
-
   if(partido.fecha)agregarTexto(tarjeta,"p","📅 "+fechaBonita(partido.fecha));
   if(partido.horario)agregarTexto(tarjeta,"p","🕒 "+partido.horario);
-
   const cancha=mapaCanchas.get(String(partido.cancha_id));
   if(cancha){
    agregarTexto(tarjeta,"p","📍 "+cancha.nombre);
    if(cancha.ubicacion)agregarTexto(tarjeta,"p",cancha.ubicacion);
   }
-
   contenedor.appendChild(tarjeta);
  });
 }
@@ -799,9 +573,7 @@ async function cargarPartidos(){
 async function cargarEquipo(){
  const profesores=document.getElementById("equipoProfesores");
  const ayudantes=document.getElementById("equipoAyudantes");
-
- const {data,error}=await db
-  .from("equipo_trabajo")
+ const {data,error}=await db.from("equipo_trabajo")
   .select("nombre,funcion,categorias,imagen_url,orden")
   .eq("activo",true)
   .order("orden",{ascending:true});
@@ -812,25 +584,19 @@ async function cargarEquipo(){
   console.error(error);
   return;
  }
-
  profesores.innerHTML="";
  ayudantes.innerHTML="";
-
  if(!data||data.length===0){
   profesores.innerHTML="<p>Próximamente presentaremos nuestro equipo.</p>";
   return;
  }
-
  data.forEach(persona=>{
   const esProfesor=persona.funcion.toLowerCase().includes("profesor");
   const contenedor=esProfesor?profesores:ayudantes;
-
   const tarjeta=document.createElement("article");
-tarjeta.style="background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 8px 28px rgba(15,65,35,.10);border:1px solid #e4eee6;transition:all .25s";
-
+  tarjeta.style="background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 8px 28px rgba(15,65,35,.10);border:1px solid #e4eee6;transition:all .25s";
   const marco=document.createElement("div");
-marco.style="height:270px;background:linear-gradient(135deg,#e8f2eb,#d6e8dc);display:flex;align-items:center;justify-content:center;overflow:hidden";
-
+  marco.style="height:270px;background:linear-gradient(135deg,#e8f2eb,#d6e8dc);display:flex;align-items:center;justify-content:center;overflow:hidden";
   if(persona.imagen_url){
    const foto=document.createElement("img");
    foto.src=persona.imagen_url;
@@ -841,134 +607,92 @@ marco.style="height:270px;background:linear-gradient(135deg,#e8f2eb,#d6e8dc);dis
   }else{
    marco.innerHTML="<span style='font-size:45px;color:#176b3a'>📷</span>";
   }
-
   const datos=document.createElement("div");
-datos.style="padding:26px 22px 28px;text-align:center;min-height:155px";
-
+  datos.style="padding:26px 22px 28px;text-align:center;min-height:155px";
   const nombre=document.createElement("h3");
   nombre.textContent=persona.nombre;
   nombre.style="font-size:23px;font-weight:800;margin:0 0 12px;color:#12452b;letter-spacing:-.4px";
-
   const funcion=document.createElement("strong");
   funcion.style="display:inline-block;background:#e7f3e9;color:#08743e;padding:8px 18px;border-radius:30px;font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.7px";
   funcion.textContent=persona.funcion;
-
   const categorias=document.createElement("p");
   categorias.textContent="Categorías: "+persona.categorias;
-categorias.style="font-size:14px;color:#65766a;line-height:1.7;margin:16px 0 0;font-weight:500";
-
+  categorias.style="font-size:14px;color:#65766a;line-height:1.7;margin:16px 0 0;font-weight:500";
   datos.append(nombre,funcion,categorias);
   tarjeta.append(marco,datos);
   contenedor.appendChild(tarjeta);
  });
 }
-/* CARRUSEL DE FOTOS DE PORTADA */
 
-let indicePortada = 0;
-let temporizadorPortada = null;
+/* CARRUSEL DE FOTOS DE PORTADA */
+let indicePortada=0;
+let temporizadorPortada=null;
 
 async function cargarCarruselPortada(){
+ const contenedor=document.getElementById("portadaSlides");
+ const puntos=document.getElementById("portadaPuntos");
+ const {data,error}=await db.from("portada_fotos")
+  .select("id,imagen_url,orden")
+  .eq("activo",true)
+  .order("orden",{ascending:true});
 
-  const contenedor = document.getElementById("portadaSlides");
-  const puntos = document.getElementById("portadaPuntos");
-
-  const {data,error} = await db
-    .from("portada_fotos")
-    .select("id,imagen_url,orden")
-    .eq("activo",true)
-    .order("orden",{ascending:true});
-
-  if(error){
-    console.error("Error al cargar fotos de portada:",error);
-    return;
-  }
-
-  if(!data || data.length === 0) return;
-
-  contenedor.innerHTML = "";
-  puntos.innerHTML = "";
-
-  data.forEach((foto,i)=>{
-
-    const slide = document.createElement("div");
-    slide.className = "portada-slide" + (i === 0 ? " activa" : "");
-
-    const img = document.createElement("img");
-    img.src = foto.imagen_url;
-    img.alt = "Fotografía del Club Social Casilda";
-    img.loading = i === 0 ? "eager" : "lazy";
-
-    slide.appendChild(img);
-
-    const overlay = document.createElement("div");
-    overlay.className = "portada-overlay";
-
-    const titulo = document.createElement("strong");
-    titulo.textContent = "Club Social Casilda";
-
-    const subtitulo = document.createElement("span");
-    subtitulo.textContent = "Escuelita de Fútbol · Deporte, familia y comunidad";
-
-    overlay.append(titulo,subtitulo);
-    slide.appendChild(overlay);
-    contenedor.appendChild(slide);
-
-    const punto = document.createElement("button");
-    punto.type = "button";
-    punto.className = "portada-punto" + (i === 0 ? " activo" : "");
-    punto.setAttribute("aria-label","Mostrar foto " + (i+1));
-    punto.addEventListener("click",()=>mostrarFotoPortada(i));
-
-    puntos.appendChild(punto);
-  });
-
-  indicePortada = 0;
-
-  document.getElementById("portadaAnterior").style.display = data.length > 1 ? "flex" : "none";
-  document.getElementById("portadaSiguiente").style.display = data.length > 1 ? "flex" : "none";
-  puntos.style.display = data.length > 1 ? "flex" : "none";
-
-  if(temporizadorPortada) clearInterval(temporizadorPortada);
-
-  if(data.length > 1){
-    temporizadorPortada = setInterval(()=>{
-      mostrarFotoPortada(indicePortada + 1);
-    },5000);
-  }
+ if(error){
+  console.error("Error al cargar fotos de portada:",error);
+  return;
+ }
+ if(!data||data.length===0)return;
+ contenedor.innerHTML="";
+ puntos.innerHTML="";
+ data.forEach((foto,i)=>{
+  const slide=document.createElement("div");
+  slide.className="portada-slide"+(i===0?" activa":"");
+  const img=document.createElement("img");
+  img.src=foto.imagen_url;
+  img.alt="Fotografía del Club Social Casilda";
+  img.loading=i===0?"eager":"lazy";
+  slide.appendChild(img);
+  const overlay=document.createElement("div");
+  overlay.className="portada-overlay";
+  const titulo=document.createElement("strong");
+  titulo.textContent="Club Social Casilda";
+  const subtitulo=document.createElement("span");
+  subtitulo.textContent="Escuelita de Fútbol · Deporte, familia y comunidad";
+  overlay.append(titulo,subtitulo);
+  slide.appendChild(overlay);
+  contenedor.appendChild(slide);
+  const punto=document.createElement("button");
+  punto.type="button";
+  punto.className="portada-punto"+(i===0?" activo":"");
+  punto.setAttribute("aria-label","Mostrar foto "+(i+1));
+  punto.addEventListener("click",()=>mostrarFotoPortada(i));
+  puntos.appendChild(punto);
+ });
+ indicePortada=0;
+ document.getElementById("portadaAnterior").style.display=data.length>1?"flex":"none";
+ document.getElementById("portadaSiguiente").style.display=data.length>1?"flex":"none";
+ puntos.style.display=data.length>1?"flex":"none";
+ if(temporizadorPortada)clearInterval(temporizadorPortada);
+ if(data.length>1){
+  temporizadorPortada=setInterval(()=>mostrarFotoPortada(indicePortada+1),5000);
+ }
 }
 
 function mostrarFotoPortada(indice){
-
-  const slides = document.querySelectorAll("#portadaSlides .portada-slide");
-  const puntos = document.querySelectorAll("#portadaPuntos .portada-punto");
-
-  if(!slides.length) return;
-
-  indicePortada = (indice + slides.length) % slides.length;
-
-  slides.forEach((slide,i)=>{
-    slide.classList.toggle("activa",i === indicePortada);
-  });
-
-  puntos.forEach((punto,i)=>{
-    punto.classList.toggle("activo",i === indicePortada);
-  });
-
-  if(temporizadorPortada){
-    clearInterval(temporizadorPortada);
-    temporizadorPortada = setInterval(()=>{
-      mostrarFotoPortada(indicePortada + 1);
-    },5000);
-  }
+ const slides=document.querySelectorAll("#portadaSlides .portada-slide");
+ const puntos=document.querySelectorAll("#portadaPuntos .portada-punto");
+ if(!slides.length)return;
+ indicePortada=(indice+slides.length)%slides.length;
+ slides.forEach((slide,i)=>slide.classList.toggle("activa",i===indicePortada));
+ puntos.forEach((punto,i)=>punto.classList.toggle("activo",i===indicePortada));
+ if(temporizadorPortada){
+  clearInterval(temporizadorPortada);
+  temporizadorPortada=setInterval(()=>mostrarFotoPortada(indicePortada+1),5000);
+ }
 }
 
-document.getElementById("portadaAnterior").addEventListener("click",()=>{
-  mostrarFotoPortada(indicePortada - 1);
-});
+document.getElementById("portadaAnterior").addEventListener("click",()=>mostrarFotoPortada(indicePortada-1));
+document.getElementById("portadaSiguiente").addEventListener("click",()=>mostrarFotoPortada(indicePortada+1));
 
-document.getElementById("portadaSiguiente").addEventListener("click",()=>{
-  mostrarFotoPortada(indicePortada + 1);
-});
 async function iniciarPagina(){
  await Promise.all([
   cargarCategorias(),
@@ -978,34 +702,23 @@ async function iniciarPagina(){
   cargarCarruselPortada()
  ]);
 }
-
 iniciarPagina();
 </script>
- 
+
 <script>
-const botonTema = document.getElementById("botonTema");
-
+const botonTema=document.getElementById("botonTema");
 function aplicarTema(tema){
-  document.documentElement.setAttribute("data-tema", tema);
-
-  botonTema.textContent = tema === "oscuro" ? "☀️" : "🌙";
-
-  botonTema.title = tema === "oscuro"
-    ? "Activar modo claro"
-    : "Activar modo oscuro";
-
-  localStorage.setItem("temaClubSocial", tema);
+ document.documentElement.setAttribute("data-tema",tema);
+ botonTema.textContent=tema==="oscuro"?"☀️":"🌙";
+ botonTema.title=tema==="oscuro"?"Activar modo claro":"Activar modo oscuro";
+ localStorage.setItem("temaClubSocial",tema);
 }
-
-const temaGuardado = localStorage.getItem("temaClubSocial") || "claro";
-
+const temaGuardado=localStorage.getItem("temaClubSocial")||"claro";
 aplicarTema(temaGuardado);
-
-botonTema.addEventListener("click", () => {
-  const temaActual = document.documentElement.getAttribute("data-tema");
-  aplicarTema(temaActual === "oscuro" ? "claro" : "oscuro");
+botonTema.addEventListener("click",()=>{
+ const temaActual=document.documentElement.getAttribute("data-tema");
+ aplicarTema(temaActual==="oscuro"?"claro":"oscuro");
 });
 </script>
-
 </body>
 </html>
